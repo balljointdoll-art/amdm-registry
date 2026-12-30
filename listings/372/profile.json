@@ -1,1 +1,30 @@
-{"listing_id":372,"domain":"oxr.ai","name":"Custom Prototypes","city":"Toronto","country":"Canada","claimed_status":"unclaimed_pilot_not_official","processes":["SLA","SLS","FDM","DMLS","CNC"],"materials_metal":["Aluminum","Inconel 625","MS1","316L","Copper","Titanium alloy"],"price":null,"lead_time":null,"rfq_url":"https://amdm.net/booking/request?listing_id=372&rfq_source=oxr.ai%2F372"}
+{
+  "listing_id": 372,
+  "domain": "oxr.ai",
+  "name": "Custom Prototypes",
+  "city": "Toronto",
+  "state": "ON",
+  "postal_code": "M8Z1J8",
+  "country": "Canada",
+  "claimed_status": "unclaimed_pilot_not_official",
+  "processes": [
+    "SLA",
+    "SLS",
+    "FDM",
+    "DMLS",
+    "CNC",
+    "full-colour"
+  ],
+  "materials_metal": [
+    "Aluminum",
+    "Inconel 625",
+    "MS1",
+    "316L",
+    "Copper",
+    "Titanium alloy"
+  ],
+  "does_not_offer": [],
+  "price": null,
+  "lead_time": null,
+  "rfq_url": "https://amdm.net/booking/request?listing_id=372&rfq_source=oxr.ai%2F372"
+}
